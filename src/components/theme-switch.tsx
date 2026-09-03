@@ -5,6 +5,7 @@ import {
   BsLinkedin,
   BsFillEnvelopeAtFill,
   BsGithub,
+  BsTwitter,
 } from "react-icons/bs";
 import { sideBarLeftSocials } from "../assets/lib/data";
 import { useState, useEffect } from "react";
@@ -41,9 +42,9 @@ export default function ThemeSwitch() {
     <div
       className={`fixed right-10  transition-all z-50
       ${
-        isTooltipVisible ? "h-[24rem] w-[4rem] z-10" : " h-[4rem] w-[4rem] z-10"
+        isTooltipVisible ? "h-[29rem] w-[4rem] z-10" : " h-[4rem] w-[4rem] z-10"
       }
-      ${isMobile ? "top-10 h-[20rem]" : "bottom-5"}`}
+      ${isMobile ? "top-10 h-[25rem]" : "bottom-5"}`}
       onMouseEnter={() => setIsTooltipVisible(true)}
       onMouseLeave={() => setIsTooltipVisible(false)}
     >
@@ -110,7 +111,7 @@ export default function ThemeSwitch() {
         </Link>
       </button>
       <button
-        className={`shortcut-btn fixed -z-10  right-10  w-[4rem] h-[4rem] bg-opacity-80 backdrop-blur-[0.5rem] border border-white border-opacity-40 shadow-2xl rounded-full flex items-center justify-center hover:scale-[1.15] active:scale-105 transition-all dark:bg-gray-950 ${
+        className={`shortcut-btn fixed -z-10 right-10 w-[4rem] h-[4rem] bg-opacity-80 backdrop-blur-[0.5rem] border border-white border-opacity-40 shadow-2xl rounded-full flex items-center justify-center hover:scale-[1.15] active:scale-105 transition-all dark:bg-gray-950 ${
           theme === "dark" ? "bg-[--darkblue]" : "bg-white"
         }
         ${
@@ -118,8 +119,33 @@ export default function ThemeSwitch() {
             ? "z-10 opacity-100 bottom-[16rem]"
             : "-z-10 opacity-0"
         }
-        
         ${isMobile ? "top-72" : "bottom-5 pointer-events-auto"}
+        ${
+          isMobile && isTooltipVisible
+            ? "pointer-events-auto"
+            : "pointer-events-none"
+        }`}
+        aria-label="My X Profile"
+      >
+        <Link
+          to={sideBarLeftSocials[2].link}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <BsTwitter />
+        </Link>
+      </button>
+      <button
+        className={`shortcut-btn fixed -z-10  right-10  w-[4rem] h-[4rem] bg-opacity-80 backdrop-blur-[0.5rem] border border-white border-opacity-40 shadow-2xl rounded-full flex items-center justify-center hover:scale-[1.15] active:scale-105 transition-all dark:bg-gray-950 ${
+          theme === "dark" ? "bg-[--darkblue]" : "bg-white"
+        }
+        ${
+          isTooltipVisible
+            ? "z-10 opacity-100 bottom-[21rem]"
+            : "-z-10 opacity-0"
+        }
+        
+        ${isMobile ? "top-[23rem]" : "bottom-5 pointer-events-auto"}
         ${
           isMobile && isTooltipVisible
             ? "pointer-events-auto"
@@ -129,7 +155,7 @@ export default function ThemeSwitch() {
         aria-label="Send me an Email"
       >
         <Link
-          to={sideBarLeftSocials[2].link}
+          to={sideBarLeftSocials[3].link}
           target="_blank"
           rel="noopener noreferrer"
         >

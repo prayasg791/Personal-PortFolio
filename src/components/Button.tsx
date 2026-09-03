@@ -11,6 +11,7 @@ interface ButtonProps {
   iconSVG?: React.FC<{ className: string }>;
   buttoncolor?: string;
   buttonhovercolor?: string;
+  download?: string;
   type?: "button" | "submit" | "reset";
   elementType?: "input" | "button";
 }
@@ -23,6 +24,7 @@ const Button: React.FC<ButtonProps> = ({
   iconSVG: IconSVGComponent,
   buttoncolor,
   buttonhovercolor,
+  download,
   type,
   elementType,
 }) => {
@@ -36,20 +38,32 @@ const Button: React.FC<ButtonProps> = ({
   if (elementType === "input") {
     return <input {...commonProps} value={value}></input>;
   } else {
+    const button = (
+      <button {...commonProps}>
+        {IconSVGComponent ? (
+          <IconSVGComponent className={"w-max h-10"} />
+        ) : (
+          <img
+            src={buttoncolor || ""}
+            alt={`${label}-icon`}
+            className={`bg-[${buttoncolor || ""}] w-16 `}
+          />
+        )}
+        {label}
+      </button>
+    );
+
+    if (download) {
+      return (
+        <a href={download} download className="no-underline">
+          {button}
+        </a>
+      );
+    }
+
     return (
       <Link to={link || ""} className="no-underline">
-        <button {...commonProps}>
-          {IconSVGComponent ? (
-            <IconSVGComponent className={"w-max h-10"} />
-          ) : (
-            <img
-              src={buttoncolor || ""}
-              alt={`${label}-icon`}
-              className={`bg-[${buttoncolor || ""}] w-16 `}
-            />
-          )}
-          {label}
-        </button>
+        {button}
       </Link>
     );
   }

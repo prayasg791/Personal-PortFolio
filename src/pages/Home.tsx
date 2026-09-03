@@ -95,6 +95,31 @@ const Home: React.FC = () => {
                 dividerStyle="solid"
               />
 
+              <section
+                id="achievement"
+                className="relative flex min-h-[34rem] flex-col items-center px-8 py-24 text-center max-lg:px-6 max-lg:py-16"
+              >
+                <h2 className="mb-8 text-white">Achievement</h2>
+                <ul className="m-0 w-full max-w-[66rem] rounded-[1.6rem] border-2 border-cyan-200/90 bg-darkblue/70 px-10 py-7 text-left shadow-[0_0_2.5rem_rgba(165,243,252,0.65)] max-lg:px-6 max-lg:py-5">
+                  <li className="my-3 list-none text-[1.8rem] text-white max-lg:text-[1.5rem]">
+                    <span className="mr-3 text-cyan-200">&gt;</span>
+                    Solved <strong className="text-cyan-200">800+ Data Structures and Algorithms problems</strong> across LeetCode, Codeforces, and CodeChef.
+                  </li>
+                  <li className="my-3 list-none text-[1.8rem] text-white max-lg:text-[1.5rem]">
+                    <span className="mr-3 text-cyan-200">&gt;</span>
+                    Achieved <strong className="text-cyan-200">Knight</strong> rank on LeetCode with a maximum rating of approximately 1710.
+                  </li>
+                  <li className="my-3 list-none text-[1.8rem] text-white max-lg:text-[1.5rem]">
+                    <span className="mr-3 text-cyan-200">&gt;</span>
+                    Achieved <strong className="text-cyan-200">Pupil</strong> rank on Codeforces with a maximum rating of approximately 1210.
+                  </li>
+                  <li className="my-3 list-none text-[1.8rem] text-white max-lg:text-[1.5rem]">
+                    <span className="mr-3 text-cyan-200">&gt;</span>
+                    Achieved <strong className="text-cyan-200">3-star</strong> rating on CodeChef with a maximum rating of approximately 1620.
+                  </li>
+                </ul>
+              </section>
+
               <LazyContact />
             </div>
           </Suspense>

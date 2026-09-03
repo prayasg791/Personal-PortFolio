@@ -21,7 +21,7 @@ import expressicon from "../../assets/icons/expressicon.svg";
 import nextjsiconwhite from "../../assets/icons/nextjsiconwhite.svg";
 import expressiconwhite from "../../assets/icons/expressiconwhite.svg";
 import { GoHome, GoPerson, GoMail, GoStack, GoProject } from "react-icons/go";
-import { FiGithub, FiLink, FiLinkedin, FiMail } from "react-icons/fi";
+import { FiGithub, FiLink, FiLinkedin, FiMail, FiTwitter } from "react-icons/fi";
 import Imprint from "../../components/Imprint";
 import Privacy from "../../components/Privacy";
 
@@ -62,13 +62,14 @@ export const headerIntroData = {
   },
   buttons: [
     {
-      name: "Contact",
+      name: "Resume",
       label: {
-        de: "Kontaktiere mich",
-        en: "Contact me",
+        de: "Mein Lebenslauf",
+        en: "My Resume",
       },
       icon: FiMail,
       color: "main-btn",
+      download: "/resume.pdf",
     },
     {
       name: "Projects",
@@ -335,6 +336,7 @@ export const navLinks = [
   { de: "Skills", en: "Skills", hash: "#skills", icon: GoStack },
   { de: "Projekte", en: "Projects", hash: "#projects", icon: GoProject },
   { de: "Über mich", en: "About me", hash: "#about-me", icon: GoPerson },
+  { de: "Erfolge", en: "Achievement", hash: "#achievement", icon: GoProject },
   { de: "Kontakt", en: "Contact", hash: "#contact", icon: GoMail },
 ] as const;
 
@@ -358,6 +360,11 @@ export const sideBarLeftSocials = [
     link: "https://github.com/prayasg791",
     icon: FiGithub,
     altimgname: "github",
+  },
+  {
+    link: "https://x.com/PrayasGupt98196",
+    icon: FiTwitter,
+    altimgname: "twitter",
   },
   {
     link: "mailto:prayasg791@gmail.com",
