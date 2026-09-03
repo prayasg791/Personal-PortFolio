@@ -1,7 +1,6 @@
 import htmlicon from "../../assets/icons/htmlicon.svg";
 
-// import boostrapicon from "../../assets/icons/boostrapicon.svg";
-// import genai from "../../assets/icons/genai.svg"
+
 import streamlit from "../../assets/icons/streamlit.svg"
 import pandas from "../../assets/icons/pandas.svg"
 import numpy from "../../assets/icons/numpy.svg"

@@ -3,13 +3,9 @@ import { aboutMeData } from "../assets/lib/data";
 import { Autoplay, Pagination, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { motion, useScroll, useTransform } from "framer-motion";
-// Swiper provides these styles at runtime, but does not expose TypeScript
-// declarations for the side-effect CSS imports in this project.
-// @ts-expect-error Swiper CSS side-effect import has no type declaration.
+
 import "swiper/css";
-// @ts-expect-error Swiper CSS side-effect import has no type declaration.
 import "swiper/css/pagination";
-// @ts-expect-error Swiper CSS side-effect import has no type declaration.
 import "swiper/css/navigation";
 import { useSectionInView } from "../assets/lib/hooks";
 import { useLanguage } from "../context/language-context";
