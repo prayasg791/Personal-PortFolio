@@ -1,11 +1,5 @@
 import htmlicon from "../../assets/icons/htmlicon.svg";
-import {
-  SiStreamlit,
-  SiPandas,
-  SiNumpy,
-  SiPlotly,
-  SiScikitlearn
-} from "react-icons/si";
+
 // import boostrapicon from "../../assets/icons/boostrapicon.svg";
 // import genai from "../../assets/icons/genai.svg"
 import streamlit from "../../assets/icons/streamlit.svg"
@@ -15,7 +9,6 @@ import plotly from "../../assets/icons/plotly.svg"
 import scikitlearn from "../../assets/icons/scikitlearn.svg"
 
 import cssicon from "../../assets/icons/cssicon.svg";
-import discordapiicon from "../../assets/icons/discordapiicon.png";
 import javascripticon from "../../assets/icons/javascripticon.svg";
 import typescripticon from "../../assets/icons/typescripticon.svg";
 import reacticon from "../../assets/icons/reacticon.svg";
@@ -32,12 +25,12 @@ import { GoHome, GoPerson, GoMail, GoStack, GoProject } from "react-icons/go";
 import { FiGithub, FiLink, FiLinkedin, FiMail } from "react-icons/fi";
 import Imprint from "../../components/Imprint";
 import Privacy from "../../components/Privacy";
-import notionapiicon from "../../assets/icons/notionapiicon.jpg"
-import slackapiicon from "../../assets/icons/slackapiicon.png"
+// import notionapiicon from "../../assets/icons/notionapiicon.jpg"
+// import slackapiicon from "../../assets/icons/slackapiicon.png"
 import cpulsicon from "../../assets/icons/c++icon.png"
 import zemdocss from "../../assets/icons/zemdocss.png"
 // import pythonicon from "../../assets/icons/pythonicon.png"
-import rubyicon from "../../assets/icons/rubyicon.png"
+// import rubyicon from "../../assets/icons/rubyicon.png"
 import medalicon from "../../assets/icons/medalicon.png"
 import aboutmeicon from "../../assets/icons/aboutmeicon.png"
 import hobbiesicon from "../../assets/icons/hobbiesicon.png"
