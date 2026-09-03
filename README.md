@@ -4,7 +4,7 @@
 
 <h1 align = "center">
 
-  PORTFOLIO V2 - [Website](https://zemerik.vercel.app)
+  PORTFOLIO V2 - [Website](https://prayasg.vercel.app/)
 
 </h1>
 
