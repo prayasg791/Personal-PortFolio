@@ -25,24 +25,22 @@ import { GoHome, GoPerson, GoMail, GoStack, GoProject } from "react-icons/go";
 import { FiGithub, FiLink, FiLinkedin, FiMail } from "react-icons/fi";
 import Imprint from "../../components/Imprint";
 import Privacy from "../../components/Privacy";
-// import notionapiicon from "../../assets/icons/notionapiicon.jpg"
-// import slackapiicon from "../../assets/icons/slackapiicon.png"
+
 import cpulsicon from "../../assets/icons/c++icon.png"
 import zemdocss from "../../assets/icons/zemdocss.png"
-// import pythonicon from "../../assets/icons/pythonicon.png"
-// import rubyicon from "../../assets/icons/rubyicon.png"
+
 import medalicon from "../../assets/icons/medalicon.png"
 import aboutmeicon from "../../assets/icons/aboutmeicon.png"
 import hobbiesicon from "../../assets/icons/hobbiesicon.png"
 import blogsicon from "../../assets/icons/blogsicon.png"
 import icon from "../../assets/img/icon.png"
 import zemprofiles from "../../assets/icons/zemprofiles.png"
-// import youtubeicon from "../../assets/icons/youtubeicon.png"
-// import zemshowcase from "../../assets/icons/zemshowcase.png"
+
 import zempostsicon from "../../assets/icons/zemposts.png"
 import astroicon from "../../assets/icons/astroicon.png"
 import zemdocs from "../../assets/icons/zemdocs.png"
-//  import profilepicture from "../../assets/img/Zemerik.png"
+
+
 import llm from "../../assets/icons/llm.svg"
 import langchain from "../../assets/icons/langchain.svg"
 
